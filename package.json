@@ -14,7 +14,7 @@
     "clsx": "^2.1.1",
     "howler": "^2.2.4",
     "lucide-react": "^0.475.0",
-    "next": "15.1.7",
+    "next": "15.4.7",
     "react": "^19.0.0",
     "react-device-detect": "^2.2.3",
     "react-dom": "^19.0.0",
